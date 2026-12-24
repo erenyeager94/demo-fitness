@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050507" />
+  <meta name="description" content="Demo Fitness — precision-engineered strength equipment. A dark, luminous home gym experience." />
+  <title>Demo Fitness — Strength, reimagined.</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+  <!-- Reusable product artwork: machined metal, specular edges, accent light -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="g-chrome" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#f5f7fa"/>
+        <stop offset="16%" stop-color="#9aa3b2"/>
+        <stop offset="38%" stop-color="#2a2f39"/>
+        <stop offset="62%" stop-color="#14171d"/>
+        <stop offset="84%" stop-color="#6c7585"/>
+        <stop offset="100%" stop-color="#d7dde7"/>
+      </linearGradient>
+      <linearGradient id="g-plate" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#0b0d11"/>
+        <stop offset="18%" stop-color="#313741"/>
+        <stop offset="34%" stop-color="#525b69"/>
+        <stop offset="50%" stop-color="#20252e"/>
+        <stop offset="72%" stop-color="#14181f"/>
+        <stop offset="90%" stop-color="#3a414d"/>
+        <stop offset="100%" stop-color="#0a0c10"/>
+      </linearGradient>
+      <linearGradient id="g-plate-top" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity=".55"/>
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="g-collar" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#0d0f14"/>
+        <stop offset="40%" stop-color="#3d4450"/>
+        <stop offset="70%" stop-color="#161a21"/>
+        <stop offset="100%" stop-color="#090b0f"/>
+      </linearGradient>
+      <linearGradient id="g-rack" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#090b0f"/>
+        <stop offset="35%" stop-color="#3b424e"/>
+        <stop offset="55%" stop-color="#1a1f27"/>
+        <stop offset="100%" stop-color="#0a0c11"/>
+      </linearGradient>
+      <linearGradient id="g-sheen" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+        <stop offset="45%" stop-color="#ffffff" stop-opacity=".18"/>
+        <stop offset="50%" stop-color="#ffffff" stop-opacity=".38"/>
+        <stop offset="55%" stop-color="#ffffff" stop-opacity=".12"/>
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+      <radialGradient id="g-floor" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="var(--accent)" stop-opacity=".34"/>
+        <stop offset="60%" stop-color="var(--accent)" stop-opacity=".08"/>
+        <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="g-fade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#fff" stop-opacity=".45"/>
+        <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="m-reflection">
+        <rect x="0" y="315" width="1000" height="150" fill="url(#g-fade)"/>
+      </mask>
+      <filter id="f-glow" x="-60%" y="-60%" width="220%" height="220%">
+        <feGaussianBlur stdDeviation="9" result="blur"/>
+        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <filter id="f-soft" x="-60%" y="-60%" width="220%" height="220%">
+        <feGaussianBlur stdDeviation="18"/>
+      </filter>
+      <pattern id="p-knurl" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+        <path d="M0 0V8" stroke="#ffffff" stroke-opacity=".14" stroke-width="1.4"/>
+      </pattern>
+    </defs>
+
+    <!-- Demo One: smart adjustable dumbbell -->
+    <symbol id="art-dumbbell" viewBox="0 55 1000 395">
+      <ellipse cx="500" cy="342" rx="380" ry="46" fill="url(#g-floor)"/>
+      <ellipse cx="500" cy="330" rx="310" ry="20" fill="#000" opacity=".75" filter="url(#f-soft)"/>
+
+      <g id="dumbbell-body">
+        <!-- Handle -->
+        <rect x="326" y="196" width="348" height="44" rx="22" fill="url(#g-chrome)"/>
+        <rect x="352" y="200" width="296" height="36" rx="18" fill="url(#p-knurl)" opacity=".7"/>
+        <rect x="466" y="191" width="68" height="54" rx="14" fill="#0a0c10" stroke="#3a414d" stroke-width="1"/>
+        <rect x="480" y="208" width="40" height="20" rx="6" fill="var(--accent)" opacity=".16"/>
+        <text x="500" y="222" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="var(--accent)">45 KG</text>
+        <rect x="330" y="197" width="340" height="2" rx="1" fill="#fff" opacity=".45"/>
+
+        <!-- Collars -->
+        <rect x="298" y="166" width="40" height="104" rx="12" fill="url(#g-collar)" stroke="#434b58" stroke-width=".8"/>
+        <rect x="662" y="166" width="40" height="104" rx="12" fill="url(#g-collar)" stroke="#434b58" stroke-width=".8"/>
+        <rect x="316" y="176" width="3" height="84" rx="1.5" fill="var(--accent)" filter="url(#f-glow)"/>
+        <rect x="681" y="176" width="3" height="84" rx="1.5" fill="var(--accent)" filter="url(#f-glow)"/>
+
+        <!-- Left plates -->
+        <g>
+          <rect x="128" y="120" width="62" height="196" rx="18" fill="url(#g-plate)" stroke="#4b5362" stroke-width=".8"/>
+          <rect x="192" y="110" width="62" height="216" rx="18" fill="url(#g-plate)" stroke="#4b5362" stroke-width=".8"/>
+          <rect x="256" y="100" width="62" height="236" rx="18" fill="url(#g-plate)" stroke="#5b6474" stroke-width=".9"/>
+          <rect x="132" y="124" width="54" height="7" rx="3" fill="url(#g-plate-top)"/>
+          <rect x="196" y="114" width="54" height="7" rx="3" fill="url(#g-plate-top)"/>
+          <rect x="260" y="104" width="54" height="7" rx="3" fill="url(#g-plate-top)"/>
+          <rect x="185" y="132" width="2.5" height="172" rx="1" fill="var(--accent)" opacity=".7" filter="url(#f-glow)"/>
+          <rect x="249" y="122" width="2.5" height="192" rx="1" fill="var(--accent)" opacity=".7" filter="url(#f-glow)"/>
+          <rect x="104" y="146" width="26" height="144" rx="11" fill="url(#g-chrome)"/>
+          <rect x="110" y="156" width="3" height="124" rx="1.5" fill="var(--accent)" opacity=".85"/>
+        </g>
+
+        <!-- Right plates -->
+        <g>
+          <rect x="810" y="120" width="62" height="196" rx="18" fill="url(#g-plate)" stroke="#4b5362" stroke-width=".8"/>
+          <rect x="746" y="110" width="62" height="216" rx="18" fill="url(#g-plate)" stroke="#4b5362" stroke-width=".8"/>
+          <rect x="682" y="100" width="62" height="236" rx="18" fill="url(#g-plate)" stroke="#5b6474" stroke-width=".9"/>
+          <rect x="814" y="124" width="54" height="7" rx="3" fill="url(#g-plate-top)"/>
+          <rect x="750" y="114" width="54" height="7" rx="3" fill="url(#g-plate-top)"/>
+          <rect x="686" y="104" width="54" height="7" rx="3" fill="url(#g-plate-top)"/>
+          <rect x="813" y="132" width="2.5" height="172" rx="1" fill="var(--accent)" opacity=".7" filter="url(#f-glow)"/>
+          <rect x="749" y="122" width="2.5" height="192" rx="1" fill="var(--accent)" opacity=".7" filter="url(#f-glow)"/>
+          <rect x="870" y="146" width="26" height="144" rx="11" fill="url(#g-chrome)"/>
+          <rect x="887" y="156" width="3" height="124" rx="1.5" fill="var(--accent)" opacity=".85"/>
+        </g>
+      </g>
+
+      <!-- Moving specular sweep (outside body so it isn't mirrored in the reflection) -->
+      <path d="M-260 0 L-100 0 L160 460 L0 460 Z" fill="url(#g-sheen)" class="product-sheen"/>
+
+      <!-- Soft floor reflection -->
+      <g transform="translate(0, 656) scale(1,-1)" mask="url(#m-reflection)" opacity=".42">
+        <use href="#dumbbell-body"/>
+      </g>
+    </symbol>
+
+    <!-- Demo Arc: compact power rack -->
+    <symbol id="art-rack" viewBox="0 30 600 390">
+      <ellipse cx="300" cy="382" rx="215" ry="24" fill="var(--accent)" opacity=".2" filter="url(#f-soft)"/>
+      <rect x="122" y="52" width="34" height="312" rx="8" fill="url(#g-rack)" stroke="#4b5362" stroke-width=".8"/>
+      <rect x="444" y="52" width="34" height="312" rx="8" fill="url(#g-rack)" stroke="#4b5362" stroke-width=".8"/>
+      <rect x="125" y="56" width="3" height="300" rx="1.5" fill="var(--accent)" filter="url(#f-glow)"/>
+      <rect x="447" y="56" width="3" height="300" rx="1.5" fill="var(--accent)" filter="url(#f-glow)"/>
+      <rect x="128" y="88" width="344" height="20" rx="6" fill="url(#g-chrome)"/>
+      <rect x="128" y="322" width="344" height="24" rx="6" fill="url(#g-rack)" stroke="#3c4450" stroke-width=".8"/>
+      <rect x="160" y="122" width="280" height="34" rx="8" fill="url(#g-plate)"/>
+      <rect x="170" y="164" width="260" height="10" rx="5" fill="#0a0c10" stroke="#343c48" stroke-width=".7"/>
+      <rect x="160" y="222" width="280" height="6" rx="3" fill="var(--accent)" opacity=".75" filter="url(#f-glow)"/>
+      <rect x="140" y="200" width="12" height="10" rx="3" fill="var(--accent)"/>
+      <rect x="448" y="200" width="12" height="10" rx="3" fill="var(--accent)"/>
+      <rect x="108" y="356" width="62" height="14" rx="5" fill="#1b2029"/>
+      <rect x="430" y="356" width="62" height="14" rx="5" fill="#1b2029"/>
+    </symbol>
+
+    <!-- Demo Ride: smart cycle -->
+    <symbol id="art-bike" viewBox="0 70 600 350">
+      <ellipse cx="300" cy="382" rx="220" ry="24" fill="var(--accent)" opacity=".2" filter="url(#f-soft)"/>
+      <circle cx="246" cy="238" r="88" fill="#0b0d11" stroke="#38404d" stroke-width="6"/>
+      <circle cx="246" cy="238" r="70" fill="none" stroke="var(--accent)" stroke-width="2" opacity=".85" filter="url(#f-glow)"/>
+      <circle cx="246" cy="238" r="48" fill="url(#g-chrome)" opacity=".65"/>
+      <circle cx="246" cy="238" r="18" fill="#0c0e13" stroke="#636c7c" stroke-width="2"/>
+      <path d="M246 238 L390 238 L430 140" fill="none" stroke="url(#g-chrome)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M390 238 L390 348" fill="none" stroke="url(#g-rack)" stroke-width="14" stroke-linecap="round"/>
+      <path d="M390 348 L452 348" fill="none" stroke="#252b35" stroke-width="12" stroke-linecap="round"/>
+      <path d="M430 140 L468 140" fill="none" stroke="url(#g-chrome)" stroke-width="12" stroke-linecap="round"/>
+      <rect x="332" y="108" width="112" height="24" rx="10" fill="#0c0e13" stroke="#48515f" stroke-width="1" transform="rotate(-8 388 120)"/>
+      <path d="M246 238 L200 128 L166 128" fill="none" stroke="url(#g-rack)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M200 128 L246 238" fill="none" stroke="var(--accent)" stroke-width="2" opacity=".7"/>
+      <circle cx="200" cy="128" r="10" fill="url(#g-chrome)"/>
+    </symbol>
+  </svg>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Demo Fitness home">DEMO FITNESS<i class="brand-glow"></i></a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#overview">Overview</a>
+        <a href="#lineup">Equipment</a>
+        <a href="#studio">Studio</a>
+        <a href="#craft">Craft</a>
+        <a href="#intelligence">Intelligence</a>
+        <a href="#specs">Tech Specs</a>
+      </nav>
+      <a class="nav-cta" href="#join">Reserve</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="overview">
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> DEMO ONE</p>
+        <h1>Strength,<br><span class="gradient-text">reimagined.</span></h1>
+        <p class="hero-sub">A single piece of precision-machined hardware. An entire studio of intelligent resistance. Built to look as powerful as it feels.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">Reserve Demo One</a>
+          <a class="btn btn-ghost" href="#lineup">Explore the lineup <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="hero-note">From $1,299 · Ships Spring 2027 · 30-day home trial</p>
+      </div>
+
+      <div class="hero-stage" id="heroStage">
+        <div class="stage-light" aria-hidden="true"></div>
+        <svg class="hero-product" viewBox="0 55 1000 395" role="img" aria-label="Demo One smart adjustable dumbbell in dark anodized finish with luminous accent light">
+          <use href="#art-dumbbell"/>
+        </svg>
+        <div class="stage-chips">
+          <div class="stage-chip stage-chip--left"><span class="chip-k">RESISTANCE</span><span class="chip-v">5 – 50 KG</span></div>
+          <div class="stage-chip stage-chip--right"><span class="chip-k">ADJUSTMENT</span><span class="chip-v">0.4 SEC</span></div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true"><span>Scroll to discover</span><i></i></div>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="statement section">
+      <div class="wrap reveal">
+        <p class="eyebrow">THE IDEA</p>
+        <h2 class="big">Everything you need.<br><span class="muted">Nothing in the way.</span></h2>
+        <p class="lead">We stripped the home gym down to its essential form, then obsessed over every millimetre. No cables. No clutter. No compromise.</p>
+      </div>
+    </section>
+
+    <!-- LINEUP -->
+    <section class="lineup section" id="lineup">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">THE LINEUP</p>
+          <h2 class="big">Built for the way<br>you move.</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card shine-card reveal">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-art"><svg viewBox="0 55 1000 395" aria-hidden="true"><use href="#art-dumbbell"/></svg></div>
+            <div class="card-meta">
+              <p class="card-tag">FLAGSHIP</p>
+              <h3>Demo One</h3>
+              <p>Smart adjustable dumbbell. 32 weight increments in a single sculpted body.</p>
+              <div class="card-foot"><span>From $1,299</span><a href="#join">Reserve →</a></div>
+            </div>
+          </article>
+          <article class="product-card shine-card reveal">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-art"><svg viewBox="0 30 600 390" aria-hidden="true"><use href="#art-rack"/></svg></div>
+            <div class="card-meta">
+              <p class="card-tag">STRUCTURE</p>
+              <h3>Demo Arc</h3>
+              <p>Compact power rack with integrated guidance lighting and magnetic attachments.</p>
+              <div class="card-foot"><span>From $2,499</span><a href="#join">Reserve →</a></div>
+            </div>
+          </article>
+          <article class="product-card shine-card reveal">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-art"><svg viewBox="0 70 600 350" aria-hidden="true"><use href="#art-bike"/></svg></div>
+            <div class="card-meta">
+              <p class="card-tag">ENDURANCE</p>
+              <h3>Demo Ride</h3>
+              <p>Silent magnetic resistance, machined flywheel, zero distracting screens.</p>
+              <div class="card-foot"><span>From $1,899</span><a href="#join">Reserve →</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDIO GALLERY -->
+    <section class="gallery section" id="studio">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">THE STUDIO</p>
+          <h2 class="big">Light, steel,<br><span class="muted">and atmosphere.</span></h2>
+        </div>
+        <div class="gallery-grid reveal">
+          <figure class="gallery-item gallery-item--hero shine-card">
+            <img src="assets/gym-open.jpg" alt="Open gym floor with strength equipment in moody lighting" />
+            <figcaption><span>01 / THE SPACE</span><strong>Built to disappear into your world</strong></figcaption>
+          </figure>
+          <figure class="gallery-item shine-card">
+            <img src="assets/adjustable-dumbbell.jpg" alt="Pair of adjustable dumbbells in low light" />
+            <figcaption><span>02 / EQUIPMENT</span><strong>Adjustable precision</strong></figcaption>
+          </figure>
+          <figure class="gallery-item shine-card">
+            <img src="assets/barbell.jpg" alt="Barbell and weight plates on a dark gym floor" />
+            <figcaption><span>03 / STRENGTH</span><strong>Every plate accounted for</strong></figcaption>
+          </figure>
+          <figure class="gallery-item shine-card">
+            <img src="assets/dumbbells.jpg" alt="Row of metal dumbbells catching the light" />
+            <figcaption><span>04 / DETAIL</span><strong>Machined to shine</strong></figcaption>
+          </figure>
+          <figure class="gallery-item shine-card">
+            <img src="assets/equipment.jpg" alt="Gym equipment kit arranged in a training space" />
+            <figcaption><span>05 / THE KIT</span><strong>Ready when you are</strong></figcaption>
+          </figure>
+          <figure class="gallery-item shine-card">
+            <img src="assets/hiit.jpg" alt="High intensity training session in a dark gym" />
+            <figcaption><span>06 / ENERGY</span><strong>Move with intent</strong></figcaption>
+          </figure>
+        </div>
+        <div class="gallery-banner reveal">
+          <img src="assets/strength.jpg" alt="" aria-hidden="true" />
+          <div class="gallery-banner-copy">
+            <p class="eyebrow">DEMO FITNESS</p>
+            <h2 class="big">Train in the dark.<br><span class="gradient-text">Shine in the light.</span></h2>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRAFT / FINISH SELECTOR -->
+    <section class="craft section" id="craft">
+      <div class="wrap craft-grid">
+        <div class="craft-copy reveal">
+          <p class="eyebrow">MATERIAL &amp; LIGHT</p>
+          <h2 class="big">Machined to<br><span class="gradient-text">catch the light.</span></h2>
+          <p class="lead">Bead-blasted anodized aluminium. Diamond-knurled steel. A hairline of light that tells you exactly where you are in every rep.</p>
+          <div class="finish-picker" role="group" aria-label="Choose a finish">
+            <button class="finish is-active" data-accent="#7dd3fc" data-name="Glacier" type="button"><i style="--swatch:#7dd3fc"></i>Glacier</button>
+            <button class="finish" data-accent="#c084fc" data-name="Ultraviolet" type="button"><i style="--swatch:#c084fc"></i>Ultraviolet</button>
+            <button class="finish" data-accent="#fb923c" data-name="Ember" type="button"><i style="--swatch:#fb923c"></i>Ember</button>
+            <button class="finish" data-accent="#4ade80" data-name="Volt" type="button"><i style="--swatch:#4ade80"></i>Volt</button>
+          </div>
+          <p class="finish-caption">Selected finish: <strong id="finishName">Glacier</strong></p>
+        </div>
+        <div class="craft-visual shine-card reveal" id="craftVisual">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="craft-orbit" aria-hidden="true"></div>
+          <svg viewBox="0 55 1000 395" role="img" aria-label="Demo One in the selected anodized finish"><use href="#art-dumbbell"/></svg>
+          <div class="craft-label"><span>ANODIZED ALUMINIUM</span><strong id="finishBadge">GLACIER</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTELLIGENCE -->
+    <section class="intelligence section" id="intelligence">
+      <div class="wrap intel-grid">
+        <div class="reveal">
+          <p class="eyebrow">DEMO OS</p>
+          <h2 class="big">Every rep,<br><span class="muted">understood.</span></h2>
+          <p class="lead">Sensors read your velocity, path and power 1,000 times a second. Demo OS adapts the load in real time and tells you exactly when to push.</p>
+          <ul class="feature-list">
+            <li><span class="feature-num">01</span><div><strong>Adaptive resistance</strong><p>Load shifts automatically to keep every set in your optimal zone.</p></div></li>
+            <li><span class="feature-num">02</span><div><strong>Form guidance</strong><p>Gentle light cues correct tempo and symmetry without a screen in your face.</p></div></li>
+            <li><span class="feature-num">03</span><div><strong>Progress that means something</strong><p>Strength, control and consistency — measured, not guessed.</p></div></li>
+          </ul>
+        </div>
+        <div class="dashboard reveal" aria-label="Training dashboard preview">
+          <div class="dash-top"><span>TODAY'S SESSION</span><span class="dash-live"><i></i> LIVE</span></div>
+          <div class="dash-rings">
+            <svg viewBox="0 0 180 180" aria-hidden="true">
+              <circle cx="90" cy="90" r="72" fill="none" stroke="#20252f" stroke-width="12"/>
+              <circle cx="90" cy="90" r="72" fill="none" stroke="var(--accent)" stroke-width="12" stroke-linecap="round" stroke-dasharray="452" stroke-dashoffset="98" transform="rotate(-90 90 90)" filter="url(#f-glow)"/>
+              <circle cx="90" cy="90" r="54" fill="none" stroke="#20252f" stroke-width="12"/>
+              <circle cx="90" cy="90" r="54" fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="12" stroke-linecap="round" stroke-dasharray="339" stroke-dashoffset="112" transform="rotate(-90 90 90)"/>
+              <circle cx="90" cy="90" r="36" fill="none" stroke="#20252f" stroke-width="12"/>
+              <circle cx="90" cy="90" r="36" fill="none" stroke="var(--accent)" stroke-opacity=".55" stroke-width="12" stroke-linecap="round" stroke-dasharray="226" stroke-dashoffset="62" transform="rotate(-90 90 90)"/>
+            </svg>
+            <div class="dash-center"><strong>84%</strong><span>COMPLETE</span></div>
+          </div>
+          <div class="dash-stats">
+            <div><span>VOLUME</span><strong>8,420 kg</strong></div>
+            <div><span>PEAK POWER</span><strong>742 W</strong></div>
+            <div><span>TEMPO</span><strong>3.1s</strong></div>
+          </div>
+          <div class="dash-bars" aria-hidden="true"><i style="--h:42%"></i><i style="--h:64%"></i><i style="--h:55%"></i><i style="--h:78%"></i><i style="--h:70%"></i><i style="--h:92%"></i><i style="--h:84%"></i><i style="--h:100%"></i><i style="--h:74%"></i><i style="--h:88%"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUMBERS -->
+    <section class="numbers section">
+      <div class="wrap numbers-grid reveal">
+        <div><strong data-count="32">0</strong><span>weight increments</span></div>
+        <div><strong data-count="1000">0</strong><span>sensor readings / sec</span></div>
+        <div><strong data-count="0.4" data-decimals="1">0</strong><span>seconds to change load</span></div>
+        <div><strong data-count="0.08" data-decimals="2">0</strong><span>m² footprint</span></div>
+      </div>
+    </section>
+
+    <!-- SPECS -->
+    <section class="specs section" id="specs">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">TECH SPECS</p>
+          <h2 class="big">The details<br><span class="muted">are the difference.</span></h2>
+        </div>
+        <div class="spec-grid reveal">
+          <div class="spec-row"><span>Resistance range</span><strong>5 – 50 kg per unit</strong></div>
+          <div class="spec-row"><span>Increment</span><strong>1.5 kg (32 steps)</strong></div>
+          <div class="spec-row"><span>Adjustment time</span><strong>0.4 seconds</strong></div>
+          <div class="spec-row"><span>Body</span><strong>Anodized 6061-T6 aluminium</strong></div>
+          <div class="spec-row"><span>Grip</span><strong>Diamond-knurled stainless steel</strong></div>
+          <div class="spec-row"><span>Connectivity</span><strong>BLE 5.3 · Wi-Fi 6 · USB-C</strong></div>
+          <div class="spec-row"><span>Battery</span><strong>30 days per charge</strong></div>
+          <div class="spec-row"><span>Dimensions</span><strong>420 × 190 × 190 mm</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN / RESERVE -->
+    <section class="join section" id="join">
+      <div class="wrap join-inner reveal">
+        <p class="eyebrow">EARLY ACCESS</p>
+        <h2 class="big">Make room for<br><span class="gradient-text">something better.</span></h2>
+        <p class="lead">Be first in line for Demo One. No payment today — just a place in the first release.</p>
+        <form class="join-form" id="reserveForm" novalidate>
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+          <button class="btn btn-primary" type="submit">Reserve my place</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        <p class="join-whatsapp">Have a question? <a data-whatsapp href="https://wa.me/919762701484" target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp <span aria-hidden="true">→</span></a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">DEMO FITNESS</p>
+      <div class="footer-links"><a href="#overview">Overview</a><a href="#lineup">Equipment</a><a href="#studio">Studio</a><a href="#specs">Tech Specs</a><a href="#join">Reserve</a></div>
+      <p class="footer-note">Concept design demo. Photography via Unsplash (Unsplash License). Not affiliated with Apple Inc.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp contact button -->
+  <a class="wa-fab" data-whatsapp href="https://wa.me/919762701484" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">
+    <span class="wa-tip" aria-hidden="true">Chat on WhatsApp</span>
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path fill="currentColor" d="M16.004 2.4C8.62 2.4 2.63 8.39 2.63 15.77c0 2.36.62 4.66 1.79 6.69L2.4 29.6l7.3-1.91a13.28 13.28 0 0 0 6.3 1.6h.01c7.38 0 13.37-5.99 13.37-13.37 0-3.57-1.39-6.93-3.92-9.45a13.26 13.26 0 0 0-9.45-3.91zm0 24.4h-.01a11.07 11.07 0 0 1-5.64-1.55l-.4-.24-4.33 1.13 1.16-4.22-.26-.43a11.04 11.04 0 0 1-1.7-5.92c0-6.11 4.97-11.08 11.09-11.08 2.96 0 5.74 1.15 7.83 3.24a10.99 10.99 0 0 1 3.24 7.84c0 6.11-4.97 11.23-10.98 11.23zm6.08-8.29c-.33-.17-1.96-.97-2.26-1.08-.3-.11-.52-.17-.74.17-.22.33-.85 1.08-1.04 1.3-.19.22-.39.25-.72.08-.33-.17-1.39-.51-2.65-1.64-.98-.87-1.64-1.95-1.83-2.28-.19-.33-.02-.51.14-.68.15-.14.33-.39.5-.58.16-.19.22-.33.33-.56.11-.22.06-.42-.03-.58-.08-.17-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.58.08-.88.42-.3.33-1.16 1.13-1.16 2.76s1.19 3.2 1.36 3.42c.17.22 2.34 3.58 5.67 5.01.79.34 1.41.55 1.89.7.79.25 1.51.22 2.08.13.63-.09 1.96-.8 2.24-1.58.28-.78.28-1.44.19-1.58-.08-.14-.3-.22-.63-.39z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
